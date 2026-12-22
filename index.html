@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironman Hub · Swim. Bike. Run. Together.</title>
+<meta name="description" content="Shared training vault of our Ironman WhatsApp group: swimming, cycling and running resources.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="nav">
+ <a class="logo" href="#top" aria-label="Ironman Hub home"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#262223"/><path d="M9 21c3-2 5-2 8 0s5 2 8 0 5-2 8 0 5 2 7 0" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="17" cy="31" r="4.5" stroke="#1170E8" stroke-width="2.4" fill="none"/><circle cx="31" cy="31" r="4.5" stroke="#1170E8" stroke-width="2.4" fill="none"/><path d="M17 31l6-6 8 6" stroke="#fff" stroke-width="2" fill="none"/><circle cx="24" cy="12" r="2.6" fill="#FFF176"/></svg></a>
+ <nav class="pills"><button class="pill" data-filter="all">All</button><button class="pill" data-filter="swimming">Swimming</button><button class="pill" data-filter="cycling">Cycling</button><button class="pill" data-filter="running">Running</button></nav>
+ <a class="cta dark" href="#library">BROWSE LIBRARY <span>↗</span></a>
+</header>
+<main id="top">
+<section class="grid hero">
+ <div class="stack">
+  <div class="card dark herocard"><h1 class="serif">Swim. Bike. Run. Together.</h1><p>The shared training vault of our Ironman WhatsApp group — the best videos, documentaries and podcasts we swap, all in one place.</p></div>
+  <a class="cta blue" href="#library">EXPLORE RESOURCES <span>↗</span></a>
+ </div>
+ <div class="card visual" aria-label="Ironman distances: 3.8 km swim, 180 km bike, 42.2 km run">
+  <svg viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" class="vis-svg" aria-hidden="true">
+   <rect width="600" height="520" fill="#E5E4E2"/>
+   <rect x="0" y="0" width="600" height="173" fill="#1170E8"/>
+   <g stroke="#fff" stroke-width="5" fill="none" opacity=".55">
+    <path d="M-10 60 q37 -22 75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0"/><path d="M-10 100 q37 -22 75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0"/><path d="M-10 140 q37 -22 75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0 t75 0"/></g>
+   <rect x="0" y="173" width="600" height="174" fill="#262223"/>
+   <g stroke="#FFF176" stroke-width="7" fill="none"><circle cx="420" cy="275" r="48"/><circle cx="540" cy="275" r="48"/><path d="M420 275 l45 -55 h55 l20 55 M465 220 l-15 -20 M520 220 l-10 -25"/></g>
+   <rect x="0" y="347" width="600" height="173" fill="#FFF176"/>
+   <g stroke="#262223" stroke-width="4" stroke-dasharray="18 14"><line x1="0" y1="470" x2="600" y2="470"/></g>
+  </svg>
+  <div class="dist d1"><b>3.8 KM</b><span>SWIM</span></div>
+  <div class="dist d2"><b>180 KM</b><span>BIKE</span></div>
+  <div class="dist d3"><b>42.2 KM</b><span>RUN</span></div>
+ </div>
+</section>
+<section class="card dark banner"><h2 class="serif">Three Disciplines</h2></section>
+<section class="grid three">
+ <button class="card disc" data-filter="swimming"><h3>Swimming</h3><p>Technique, open water and the minds behind the fastest swimmers.</p><span class="count" data-count="swimming">0 resources</span><span class="arrow">↗</span></button>
+ <button class="card disc" data-filter="cycling"><h3>Cycling</h3><p>Documentaries, bike craft and the stories of cycling's legends.</p><span class="count" data-count="cycling">0 resources</span><span class="arrow">↗</span></button>
+ <button class="card disc" data-filter="running"><h3>Running</h3><p>Training plans, endurance science and long-run podcasts.</p><span class="count" data-count="running">0 resources</span><span class="arrow">↗</span></button>
+</section>
+<section id="library" class="card light library">
+ <div class="libhead"><h2 class="serif">The Library</h2>
+  <div class="controls"><div class="pills" role="group" aria-label="Filter by discipline"><button class="pill" data-filter="all">All</button><button class="pill" data-filter="swimming">Swimming</button><button class="pill" data-filter="cycling">Cycling</button><button class="pill" data-filter="running">Running</button></div>
+  <input id="search" type="search" placeholder="Search titles, creators…" aria-label="Search resources"></div></div>
+ <div id="results" class="resgrid"></div>
+ <p id="empty" class="empty" hidden>No resources match. Try another filter or search.</p>
+</section>
+<section class="grid callout">
+ <div class="card yellow"><p class="quote">"Got a video, podcast, or guide worth sharing? Drop it in our Ironman WhatsApp group."</p><span class="sig">— The Ironman crew</span></div>
+ <div class="card dark stats"><h3>Library count</h3>
+  <ul><li><span>Swimming</span><b data-count-n="swimming">0</b></li><li><span>Cycling</span><b data-count-n="cycling">0</b></li><li><span>Running</span><b data-count-n="running">0</b></li><li class="total"><span>Total</span><b data-count-n="total">0</b></li></ul></div>
+</section>
+<section class="card brand"><span>IRONMAN HUB</span></section>
+<footer class="grid foot">
+ <a class="card dark cta-card" href="https://github.com/andreagarretta/ironman-hub" target="_blank" rel="noopener">VIEW ON GITHUB <span>↗</span></a>
+ <div class="card light">Swim 3.8 · Bike 180 · Run 42.2</div>
+ <div class="card light">© <span id="yr"></span> Ironman Hub · made for our WhatsApp group</div>
+</footer>
+</main>
+<script src="app.js"><\/script>
+</body></html>

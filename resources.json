@@ -1,0 +1,29 @@
+[
+  {
+    "title": "How We Built the Fastest Swimmer in History",
+    "creator": "matthewismith",
+    "discipline": "swimming",
+    "format": "YouTube Video",
+    "url": "https://www.youtube.com/watch?v=oCNx8Xa-oug",
+    "embedUrl": "https://www.youtube.com/embed/oCNx8Xa-oug",
+    "thumbnail": "https://i.ytimg.com/vi/oCNx8Xa-oug/hqdefault.jpg"
+  },
+  {
+    "title": "POG1 | The Making of a Legend | Full Documentary by Colnago Cultura",
+    "creator": "ColnagoWorld",
+    "discipline": "cycling",
+    "format": "YouTube Documentary",
+    "url": "https://www.youtube.com/watch?v=EoU_Aez3-vM",
+    "embedUrl": "https://www.youtube.com/embed/EoU_Aez3-vM",
+    "thumbnail": "https://i.ytimg.com/vi/EoU_Aez3-vM/hqdefault.jpg"
+  },
+  {
+    "title": "Training Essentials for Ultrarunning with Coach Jason Koop (repost!)",
+    "creator": "Spotify Podcast",
+    "discipline": "running",
+    "format": "Podcast Episode",
+    "url": "https://open.spotify.com/episode/3pvLXeAR64D4sswlndNGRQ",
+    "embedUrl": "https://open.spotify.com/embed/episode/3pvLXeAR64D4sswlndNGRQ?utm_source=oembed",
+    "thumbnail": "https://image-cdn-ak.spotifycdn.com/image/ab67656300005f1f99c119e7ca1268b1f93ce761"
+  }
+]
